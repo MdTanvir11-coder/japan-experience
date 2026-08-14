@@ -1,0 +1,2 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}body{margin:0;background:#0a0a0f;color:#f5f5f7;overflow-x:hidden}::-webkit-scrollbar{width:4px}::-webkit-scrollbar-thumb{background:#ff5c8a}.section{min-height:100vh;display:flex;align-items:center;padding:8vw;position:relative;z-index:2}
